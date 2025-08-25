@@ -72,7 +72,7 @@ Além do ESP32, o projeto utiliza:
 
 👨‍💻 Autores
 
-Este projeto foi desenvolvido com dedicação pela seguinte equipe:
+Este projeto foi desenvolvido pela seguinte equipe:
 
     Tobias - @rochabias
 
